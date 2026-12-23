@@ -1,0 +1,16 @@
+# made by the app
+/data/
+/projects/
+/work/
+/Finished models/
+/engine/
+/engine.new/
+/engine-download/
+/.venv/
+# models and maps never belong in git
+*.gguf
+*.imatrix
+__pycache__/
+*.pyc
+*.log
+/build/

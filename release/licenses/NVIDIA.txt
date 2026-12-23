@@ -1,0 +1,7 @@
+The files cublas64_13.dll, cublasLt64_13.dll and cudart64_13.dll in the "engine"
+folder are NVIDIA CUDA runtime files. They belong to NVIDIA Corporation and are
+not covered by the license of AI Model Trim. Their own terms apply:
+https://docs.nvidia.com/cuda/eula/index.html
+They are included only so that AI Model Trim can use NVIDIA graphics cards.
+Don't take them out to share or use them separately.
+NVIDIA does not sponsor or endorse this app.

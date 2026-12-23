@@ -1,0 +1,36 @@
+AI MODEL TRIM
+Makes AI models smaller, on your own computer.
+
+THE EASY WAY ON WINDOWS
+Download the ready ZIP from the Releases page on GitHub, extract it, and
+open AI Model Trim.exe. Python and the tools are already inside.
+
+INSTALL ON WINDOWS FROM THIS SOURCE CODE
+1. Install Python 3.10 or newer from https://www.python.org/downloads/
+   In the installer, tick "Add python.exe to PATH".
+   Skip this step if you already have Python.
+2. If this folder is still inside a ZIP file, right-click the ZIP
+   and choose "Extract All" first.
+3. Double-click start.bat
+   The first start downloads the tools (25 to 830 MB). Please wait.
+4. For an icon on your desktop, double-click make-desktop-icon.bat once.
+
+INSTALL ON LINUX
+Open a terminal in this folder and run:  ./start.sh
+
+HOW TO USE IT
+1. Pick a model (.gguf file). "Scan a drive" can find them for you.
+2. Pick a size. The app marks a good one for you.
+3. Press Start.
+4. The new model appears in the folder "Finished models".
+
+Your original model is only read. It is never changed or deleted.
+Closing the window does not stop the work. Use "Close app" to stop.
+
+PLEASE BE CAREFUL
+This is an early version. A smaller model can make more mistakes than
+the original. Test it with your own questions, and keep your original
+until you are happy with the new one.
+
+More help: README.md
+License: Apache License 2.0 (see LICENSE and NOTICE)
